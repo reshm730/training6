@@ -1,0 +1,111 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+.dark {
+  width: 100%;
+  height: 100vh;
+  background: #444;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.dark .box {
+  width: 200px;
+  padding: 10px;
+  box-shadow: 0 4px 10px #fff;
+  background: #eee;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 1.25em;
+  transition: all ease-in 0.25s;
+}
+.dark .box button {
+  width: 100%;
+  padding: 8px 10px;
+  background: #eee;
+  box-shadow: 2px 2px 5px #ccc;
+  color: #000;
+  border: 15px solid #eee;
+  border-radius: 5px;
+  font-size: 1.25em;
+  font-weight: 550px;
+  cursor: pointer;
+  transition: all ease-in 0.25s;
+}
+.dark .box button:active {
+  scale: 0.9;
+}
+.dark .box i {
+  font-weight: 550px;
+  font-size: 3.25em;
+  color: #444;
+  transition: all ease-in 0.25s;
+}
+.dark .box .bounce {
+  animation: bounce 1s;
+}
+@keyframes bounce {
+  0%,
+  100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-130px);
+  }
+}
+
+.light {
+  width: 100%;
+  height: 100vh;
+  background: #f0f0f0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.light .box {
+  width: 200px;
+  padding: 10px;
+  box-shadow: 0 4px 10px #444;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 1.25em;
+  transition: all ease-in 0.25s;
+}
+.light .box button {
+  width: 100%;
+  padding: 8px 20px;
+  background: #eee;
+  border: 20px solid #eee;
+  color: #000;
+  border-radius: 5px;
+  font-size: 1.25em;
+  font-weight: 550px;
+  cursor: pointer;
+  transition: all ease-in 0.25s;
+}
+.light .box button:active {
+  scale: 0.9;
+}
+.light .box i {
+  font-weight: 550px;
+  font-size: 3.25em;
+  color: #111;
+  transition: all ease-in 0.25s;
+  animation: bounce 1s;
+}
+@keyframes bounce {
+  0%,
+  100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-130px);
+  }
+}
